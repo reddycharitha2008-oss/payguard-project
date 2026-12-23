@@ -1,0 +1,6 @@
+{
+  "name": "PayGuard – Business Payment Review Portal",
+  "description": "A demonstration portal for manually reviewing business email payment requests, comparing changed beneficiary details, documenting fraud complaints, and exporting incident reports using fictional data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
